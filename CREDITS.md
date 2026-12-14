@@ -1,17 +1,15 @@
-# Image credits — Meenakshi Foundation
+# Photography
 
-## Photographs
+All photographs are freely licensed and are placeholders for the trust's own photographs.
 
-**assets/img/hero.jpg** — "Raw clay vessels and flower pots are sequenced for baking"
-- Photographer: Mayurimdas
-- Licence: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)
-- Source: https://commons.wikimedia.org/wiki/File:Raw_clay_vessels_and_flower_pots_are_sequenced_for_baking.jpg
-- Changes: resized to 2400px wide, re-encoded as JPEG, cropped by the page layout.
+## kitchen.jpg (home page, Meenakshi Foundation)
 
-## Not photographs
+- Title: Gurudwara Bangla Sahib-Langar (12)
+- Photographer: Ji-Elle
+- Licence: CC BY-SA 4.0 - https://creativecommons.org/licenses/by-sa/4.0/
+- Source: https://commons.wikimedia.org/wiki/File:Gurudwara_Bangla_Sahib-Langar_(12).jpg
+- Used as: the inset photograph on the home page, captioned as a langar kitchen in Delhi.
 
-**assets/img/document.jpg** is a generated placeholder for a document scan, not a photograph and not a real e-stamp certificate. Replace it with a scan of the trust's own certificate before publication.
+## hero.jpg, work.jpg, document.jpg
 
-## Typefaces
-
-Fraunces (Undercase Type, SIL Open Font License 1.1) and Inter (Rasmus Andersson, SIL Open Font License 1.1). Self-hosted in assets/fonts.
+Retained from the first build and no longer used by any page.
