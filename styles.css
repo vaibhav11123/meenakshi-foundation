@@ -185,9 +185,8 @@ main{padding:0 var(--gutter) 0}
   .rail{position:static;width:auto;border-right:none;border-bottom:1px solid var(--rule);
     padding:20px var(--gutter) 14px;gap:16px}
   .rail__name{font-size:16px}
-  .rail__nav{flex-direction:row;gap:8px;overflow-x:auto;scrollbar-width:none;
-    padding-bottom:4px;-webkit-overflow-scrolling:touch}
-  .rail__nav::-webkit-scrollbar{display:none}
+  .rail__nav{flex-direction:row;flex-wrap:wrap;gap:7px;overflow:visible;
+    padding-bottom:2px}
   .rail__nav a{white-space:nowrap;border:1px solid var(--rule);border-radius:999px;
     padding:7px 13px;font-size:12.5px;color:var(--ink-2)}
   .rail__nav a::before{display:none}
