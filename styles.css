@@ -183,3 +183,10 @@ html.reduced .rings{opacity:.35}
 html.reduced .mtoggle i{background:rgba(243,244,234,.4)}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 .hero__foot{z-index:6;padding-top:2.4rem;background:linear-gradient(0deg,var(--forest) 34%,rgba(20,35,26,.85) 66%,transparent)}
+.hours__v{white-space:nowrap}
+@media(max-width:940px){
+  .hero__foot{flex-direction:column;align-items:flex-start;gap:.35rem;padding-bottom:4.2rem}
+  .hero__foot [data-open]{display:none}
+  .hours__r{grid-template-columns:1fr auto}
+  .hours__v{font-size:clamp(1.3rem,5.6vw,2rem)}
+}
