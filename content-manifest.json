@@ -1,0 +1,321 @@
+{
+  "version": 1,
+  "generated": "2026-12-15",
+  "note": "Every block listed under 'invented' is written placeholder content, so the site reads as a finished thing to show people. Each block carries the matching data-c attribute in the HTML; a block without one is either a verified registration fact or a plain instruction to visitors. To swap in the real thing: replace the block's text in the page and delete its entry here. No entry in this file authorises an invented registration, approval, address, date or financial fact.",
+  "sites": {
+    "harmaya-social-welfare-trust": {
+      "repo": "vaibhav11123/harmaya-social-welfare-trust",
+      "url": "https://vaibhav11123.github.io/harmaya-social-welfare-trust/",
+      "invented": [
+        {
+          "id": "harmaya/index/statement",
+          "kind": "prose",
+          "where": "home · 01 The trust",
+          "what_it_says_now": "The paragraph that opens the site: a small trust on B Block, a shrine, classes, families asking for help, constituted 28 March 2024.",
+          "replace_with": "The trustees' own account of what the trust is, in their words."
+        },
+        {
+          "id": "harmaya/index/figures",
+          "kind": "figures",
+          "where": "home · 02 The work in figures",
+          "what_it_says_now": "20 at the shrine on a weekday, 200 at a festival, 40 children, 15 households a month, 3 trustees.",
+          "replace_with": "The trust's own counts. Each figure is a single number in the markup, so replacing one is a text change."
+        },
+        {
+          "id": "harmaya/index/relief-chart",
+          "kind": "chart",
+          "where": "home · 03 Relief, month by month",
+          "what_it_says_now": "Twelve monthly bars, 11 to 24 households.",
+          "replace_with": "Twelve months from the book, or the chart removed."
+        },
+        {
+          "id": "harmaya/index/voice-1",
+          "kind": "quotes",
+          "where": "home · 04 What families say",
+          "what_it_says_now": "One written example, attributed to a role rather than a name.",
+          "replace_with": "A real quotation with the speaker's consent."
+        },
+        {
+          "id": "harmaya/index/voice-2",
+          "kind": "quotes",
+          "where": "home · 04 What families say",
+          "what_it_says_now": "One written example, attributed to a role rather than a name.",
+          "replace_with": "A real quotation with the speaker's consent."
+        },
+        {
+          "id": "harmaya/index/voice-3",
+          "kind": "quotes",
+          "where": "home · 04 What families say",
+          "what_it_says_now": "One written example, attributed to a role rather than a name.",
+          "replace_with": "A real quotation with the speaker's consent."
+        },
+        {
+          "id": "harmaya/index/month-split",
+          "kind": "chart",
+          "where": "home · 05 A month at the trust",
+          "what_it_says_now": "An illustrative split of a rupee: ration 46, medicine 22, books 17, premises 15.",
+          "replace_with": "The real split from the accounts for 2024-25."
+        },
+        {
+          "id": "harmaya/index/work-1..3",
+          "kind": "prose",
+          "where": "home · 06 The work",
+          "what_it_says_now": "Three programme summaries with the same figures as above.",
+          "replace_with": "The trustees' description of each programme."
+        },
+        {
+          "id": "harmaya/index/timeline",
+          "kind": "prose",
+          "where": "home · 07 The record",
+          "what_it_says_now": "Four dated nodes: 28 Mar 2024, 12 Nov 2024, AY 2025-26, 2027. The dates are verified; the sentences explaining them are written.",
+          "replace_with": "Checked against the deed and the certificates, then reworded by the trust if it wants."
+        },
+        {
+          "id": "harmaya/index/steps",
+          "kind": "prose",
+          "where": "home · 09 How a request is decided",
+          "what_it_says_now": "Four steps from a family asking to the entry in the book.",
+          "replace_with": "The trustees' actual process, which may be shorter or longer."
+        },
+        {
+          "id": "harmaya/index/trustees",
+          "kind": "prose",
+          "where": "home and about · Trustees",
+          "what_it_says_now": "Three trustees described by role only, no names.",
+          "replace_with": "Real roles, and names if the trustees want them published."
+        },
+        {
+          "id": "harmaya/about/*",
+          "kind": "prose",
+          "where": "about",
+          "what_it_says_now": "Constituted, why it exists, what it does, how it is paid for.",
+          "replace_with": "The trustees' own account."
+        },
+        {
+          "id": "harmaya/work/programmes",
+          "kind": "prose",
+          "where": "work · three programmes",
+          "what_it_says_now": "Four paragraphs per programme, marked .ph in the markup.",
+          "replace_with": "Real detail: hours, numbers, who teaches, what is given."
+        },
+        {
+          "id": "harmaya/work/session",
+          "kind": "schedule",
+          "where": "work · A class, hour by hour",
+          "what_it_says_now": "A written 4:00 to 7:00 afternoon for the classes.",
+          "replace_with": "The real timetable."
+        },
+        {
+          "id": "harmaya/get-help/*",
+          "kind": "prose",
+          "where": "help",
+          "what_it_says_now": "What you can ask for, what to bring, who answers, after you ask, four questions answered in place.",
+          "replace_with": "The trust's own words. The 'do not pay anyone' notice is a safeguard, not a placeholder, and should stay."
+        },
+        {
+          "id": "harmaya/support/prices",
+          "kind": "money",
+          "where": "support · What it pays for",
+          "what_it_says_now": "Ration 1,200, books 800, medicine 600, premises 2,000. Illustrative amounts, not from any document.",
+          "replace_with": "Real unit costs, or the list removed."
+        },
+        {
+          "id": "harmaya/support/rupee-split",
+          "kind": "chart",
+          "where": "support · Where it goes",
+          "what_it_says_now": "An illustrative split of one rupee given.",
+          "replace_with": "The real split from the accounts."
+        },
+        {
+          "id": "harmaya/governance/*",
+          "kind": "prose",
+          "where": "record",
+          "what_it_says_now": "Annual report slot, what we do not claim, what you can ask to see.",
+          "replace_with": "The trust's own statements, once the accounts are written up."
+        },
+        {
+          "id": "harmaya/contact/*",
+          "kind": "prose",
+          "where": "contact",
+          "what_it_says_now": "Office hours and the note about coming in the morning.",
+          "replace_with": "The real hours."
+        }
+      ],
+      "needs_verification": [
+        {
+          "item": "Bank account 171902000000644 and IFSC IOBA0001719 (support page)",
+          "why": "Removed from the live pages on 2025-12-15 at the user's instruction: neither number could be confirmed against a document, and a wrong account number on a donation page sends a stranger's money to the wrong place. The pages now say the details are being checked.",
+          "action": "Restore the account number and IFSC only when the trust confirms them from a statement or cheque book."
+        },
+        {
+          "item": "Phone 98100 57231 and email surenderingsh154@gmail.com",
+          "why": "Also carried over from the first build, not in the verified facts.",
+          "action": "Confirm with the managing trustee."
+        },
+        {
+          "item": "The unit prices on the support page",
+          "why": "Invented amounts, framed as illustrative.",
+          "action": "Replace with real costs or remove the list."
+        },
+        {
+          "item": "Registered name as 'Hari Maya Social Welfare Trust'",
+          "why": "The verified facts give the trust as HARMAYA SOCIAL WELFARE TRUST; the live site and the repo name use Hari Maya. I did not change it either way.",
+          "action": "Confirm the registered spelling from the certificate and use it everywhere, including the repo name."
+        }
+      ],
+      "verified_facts_used_verbatim": [
+        "PAN AADTH0887K",
+        "B-99, B Block, Sector 72, Noida, Uttar Pradesh 201301",
+        "DIN AADTH0887KF2024101",
+        "e-Stamp IN-UP06436223619067, issued 28 March 2024",
+        "Constituted 28 March 2024",
+        "Provisional 12A dated 12 November 2024, AY 2025-26 to 2027-28",
+        "80G granted 12 November 2024, renewal due 2027",
+        "Described as religious cum charitable"
+      ]
+    },
+    "meenakshi-foundation": {
+      "repo": "vaibhav11123/meenakshi-foundation",
+      "url": "https://vaibhav11123.github.io/meenakshi-foundation/",
+      "invented": [
+        {
+          "id": "meenakshi/index/hero",
+          "kind": "prose",
+          "where": "home · hero",
+          "what_it_says_now": "The kitchen opens at eleven, and the lede about a kitchen six days a week, a shrine and small direct help.",
+          "replace_with": "The trustees' own account."
+        },
+        {
+          "id": "meenakshi/index/day",
+          "kind": "schedule",
+          "where": "home · A day here",
+          "what_it_says_now": "Five times from 10:00 to 17:00, with the day bar drawn from them.",
+          "replace_with": "The real hours. The live clock reads whatever hours are in the markup, so this is the one block to change for the clock to tell the truth."
+        },
+        {
+          "id": "meenakshi/index/week-menu",
+          "kind": "schedule",
+          "where": "home · The week in the kitchen",
+          "what_it_says_now": "Six days of illustrative meals.",
+          "replace_with": "What the kitchen actually cooks, week by week."
+        },
+        {
+          "id": "meenakshi/index/plates-chart",
+          "kind": "chart",
+          "where": "home · Plates, day by day",
+          "what_it_says_now": "Seven bars, 54 to 89, Sunday empty.",
+          "replace_with": "The kitchen's own count, or the chart removed."
+        },
+        {
+          "id": "meenakshi/index/voice-1",
+          "kind": "quotes",
+          "where": "home · From the queue",
+          "what_it_says_now": "One written example, attributed to a role rather than a name.",
+          "replace_with": "A real quotation with the speaker's consent."
+        },
+        {
+          "id": "meenakshi/index/voice-2",
+          "kind": "quotes",
+          "where": "home · From the queue",
+          "what_it_says_now": "One written example, attributed to a role rather than a name.",
+          "replace_with": "A real quotation with the speaker's consent."
+        },
+        {
+          "id": "meenakshi/index/figures",
+          "kind": "figures",
+          "where": "home · The size of it",
+          "what_it_says_now": "60 a day, 90 on a Tuesday, 20 households a month.",
+          "replace_with": "The kitchen's own counts."
+        },
+        {
+          "id": "meenakshi/index/work-1..3",
+          "kind": "prose",
+          "where": "home · What we do",
+          "what_it_says_now": "Three programme summaries.",
+          "replace_with": "The trustees' description."
+        },
+        {
+          "id": "meenakshi/work/kitchen-hours",
+          "kind": "schedule",
+          "where": "work · Inside the kitchen",
+          "what_it_says_now": "Five moments between 10:00 and 13:00.",
+          "replace_with": "The real routine."
+        },
+        {
+          "id": "meenakshi/work/plate-cost",
+          "kind": "chart",
+          "where": "work · What a plate costs",
+          "what_it_says_now": "About 41 rupees a plate, split four ways.",
+          "replace_with": "The real cost per plate from the kitchen's spending."
+        },
+        {
+          "id": "meenakshi/about/*",
+          "kind": "prose",
+          "where": "who we are",
+          "what_it_says_now": "How it began, the deed, who decides.",
+          "replace_with": "The trustees' own account."
+        },
+        {
+          "id": "meenakshi/support/prices",
+          "kind": "money",
+          "where": "support · What a donation buys",
+          "what_it_says_now": "2,500 a day of meals, 800 books, 600 medicine, 2,000 upkeep. Illustrative.",
+          "replace_with": "Real unit costs."
+        },
+        {
+          "id": "meenakshi/support/rupee-split",
+          "kind": "chart",
+          "where": "support · Where a thousand rupees goes",
+          "what_it_says_now": "An illustrative split: food 710, medicine and fees 180, running costs 110.",
+          "replace_with": "The real split."
+        },
+        {
+          "id": "meenakshi/get-help/*",
+          "kind": "prose",
+          "where": "get help",
+          "what_it_says_now": "What you can ask for, what to bring, who answers, after you ask.",
+          "replace_with": "The trust's own words. The 'do not pay anyone' notice is a safeguard and should stay."
+        },
+        {
+          "id": "meenakshi/contact/*",
+          "kind": "prose",
+          "where": "contact",
+          "what_it_says_now": "Finding us, and the note about calling before travelling.",
+          "replace_with": "The trust's own words."
+        }
+      ],
+      "needs_verification": [
+        {
+          "item": "Bank account 171902000000645 and IFSC IOBA0001719 (support page)",
+          "why": "Removed from the live pages on 2025-12-15 at the user's instruction: neither number could be confirmed against a document, and a wrong account number on a donation page sends a stranger's money to the wrong place. The pages now say the details are being checked.",
+          "action": "Restore the account number and IFSC only when the trust confirms them from a statement or cheque book."
+        },
+        {
+          "item": "Phone 98100 57237 and email nehalem2014@gmail.com",
+          "why": "Carried over from the first build, not in the verified facts.",
+          "action": "Confirm with the managing trustee."
+        },
+        {
+          "item": "Registered office C-154, Sector 72",
+          "why": "One earlier sheet in the file gives C-194 Second Floor for this foundation. I published only the address already live on the site and did not print the other one anywhere.",
+          "action": "Confirm against the registered deed, then correct this line if it is wrong. This is the one fact on either site that two of the trust's own papers disagree about."
+        },
+        {
+          "item": "Whether the trust is on six days or seven",
+          "why": "The pages say six days a week and that the kitchen rests one day plus the day after a festival. Which weekday is not printed anywhere, so the live status says 'serving hours now' rather than 'open today'.",
+          "action": "Tell me the closed day and the status can name it."
+        }
+      ],
+      "verified_facts_used_verbatim": [
+        "PAN AATTM4057C",
+        "C-154, Sector 72, Noida 201301",
+        "Constituted 28 March 2024",
+        "e-Stamp IN-UP06436223618808, issued 28 March 2024",
+        "Application 6785704057CE2024101 (held back from the pages: I could not state what it is an application for)",
+        "Section 12A: not confirmed",
+        "Section 80G: not confirmed",
+        "Described as religious cum charitable"
+      ]
+    }
+  }
+}
