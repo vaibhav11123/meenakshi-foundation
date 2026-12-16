@@ -72,3 +72,35 @@ html.reduced *{animation:none!important}
 .w{opacity:0;transform:translateY(.5em);transition:opacity .7s var(--ease),transform .8s var(--ease);display:inline-block}
 .in .w{opacity:1;transform:none}
 html.no-js .w{opacity:1;transform:none}
+/* band: hours as objects */
+.band{position:relative;overflow:hidden;padding:clamp(3rem,10vh,7rem) var(--gut);display:grid;gap:clamp(1.2rem,4vh,2.4rem)}
+.band__bg{position:absolute;inset:0;z-index:0}
+.band__bg img{width:100%;height:100%;object-fit:cover;opacity:.4}
+.band__scrim{position:absolute;inset:0;z-index:1;background:linear-gradient(180deg,rgba(15,33,24,.75),rgba(15,33,24,.95))}
+.band__in{position:relative;z-index:2}
+.band__k{font:600 .62rem/1 Inter,sans-serif;letter-spacing:.22em;text-transform:uppercase;color:var(--amber);margin-bottom:1rem}
+.band__h{font-family:Bricolage,sans-serif;font-weight:300;font-size:clamp(1.7rem,4.6vw,3.2rem);line-height:1;letter-spacing:-.035em;max-width:24ch}
+.hours3{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(1rem,3vw,2.4rem);margin-top:clamp(1.4rem,4vh,2.6rem);border-top:1px solid rgba(243,239,226,.25);padding-top:clamp(1rem,3vh,1.6rem)}
+.hours3 div{display:grid;gap:.5rem}
+.hours3 b{font-family:Bricolage,sans-serif;font-weight:200;font-size:clamp(1.6rem,4.4vw,3rem);line-height:1;letter-spacing:-.04em;font-variant-numeric:tabular-nums;color:var(--cream)}
+.hours3 span{font:600 .58rem/1.5 Inter,sans-serif;letter-spacing:.18em;text-transform:uppercase;color:var(--dim)}
+.hours3 em{font-style:normal;color:var(--amber);font-size:.72rem;letter-spacing:.16em;text-transform:uppercase}
+@media(max-width:700px){.hours3{grid-template-columns:1fr;gap:1rem}.hours3 div{grid-template-columns:auto 1fr;align-items:baseline;gap:.8rem}}
+/* perf + overlap pass */
+.disc{mix-blend-mode:normal;background:var(--amber)}
+.disc.on{background:var(--cream);mix-blend-mode:normal}
+.disc.on span{color:var(--g)}
+.nav{background:rgba(15,33,24,.92)}
+.toggle{backdrop-filter:none;background:rgba(15,33,24,.92)}
+.plate figure{will-change:transform}
+.day__track{will-change:transform}
+.nums>div{padding-bottom:.4rem}
+.n__n{line-height:1;padding-bottom:.5rem}
+.n__l{margin-top:.55rem}
+.plates__hd span{max-width:18ch;text-align:right;line-height:1.6}
+.day__hd span{white-space:nowrap}
+@media(max-width:700px){.plates__hd{flex-direction:column;gap:.5rem;align-items:flex-start}.plates__hd span{text-align:left}}
+.hero__k{margin-bottom:2.4rem}
+.clock{display:block;padding-top:.06em}
+@media(max-width:700px){.hero__k{margin-bottom:1.8rem}}
+@media(max-width:700px){.plates__hd span{display:none}}
