@@ -49,6 +49,7 @@
 
   /* cached layout */
   var clock=document.querySelector('.clock'), plates=[], day=null, nums=[];
+  var rules=[],drifts=[],spins=[];
   function measure(){
     plates=[].slice.call(document.querySelectorAll('.plate')).map(function(pl){
       var fig=pl.querySelector('figure');
@@ -62,6 +63,13 @@
     nums=[].slice.call(document.querySelectorAll('[data-num]')).map(function(el){
       var box=el.parentElement; return {el:box,top:box.getBoundingClientRect().top+scrollY};
     });
+
+    rules=[].slice.call(document.querySelectorAll('[data-rule]')).map(function(el){
+      var r=el.getBoundingClientRect();return {el:el,top:r.top+scrollY};});
+    drifts=[].slice.call(document.querySelectorAll('[data-drift]')).map(function(el){
+      var r=el.getBoundingClientRect();return {el:el,top:r.top+scrollY,h:el.offsetHeight,d:parseFloat(el.getAttribute('data-drift'))||0.1};});
+    spins=[].slice.call(document.querySelectorAll('[data-spin]')).map(function(el){
+      var r=el.getBoundingClientRect();return {el:el,top:r.top+scrollY,h:el.offsetHeight,a:parseFloat(el.getAttribute('data-spin'))||6};});
   }
   function apply(){
     var vh=innerHeight, y=scrollY, off=html.classList.contains('reduced')?0:1;
@@ -76,6 +84,15 @@
     for(var j=0;j<nums.length;j++){var f=nums[j], pr3=Math.min(1,Math.max(0,(vh-(f.top-y))/(vh*0.8)));
       f.el.style.transform='translate3d(0,'+((1-pr3)*28*off)+'px,0)';
       f.el.style.opacity=html.classList.contains('reduced')?1:(0.3+pr3*0.7);}
+
+    for(var q1=0;q1<rules.length;q1++){var ru=rules[q1];
+      if(html.classList.contains('reduced')){ru.el.style.transform='none';continue;}
+      var pq=Math.min(1,Math.max(0,(vh-(ru.top-y))/(vh*0.55)));
+      ru.el.style.transform='scaleX('+(0.06+pq*0.94).toFixed(3)+')';}
+    for(var q2=0;q2<drifts.length;q2++){var dr=drifts[q2], pd=(y+vh-dr.top)/(vh+dr.h);
+      dr.el.style.transform='translate3d(0,'+((0.5-pd)*dr.d*240*off).toFixed(2)+'px,0)';}
+    for(var q3=0;q3<spins.length;q3++){var sp=spins[q3], ps=(y+vh-sp.top)/(vh+sp.h);
+      sp.el.style.transform='rotate('+((0.5-ps)*sp.a*off).toFixed(2)+'deg)';}
   }
   var raf=false;
   addEventListener('scroll',function(){if(!raf){raf=true;requestAnimationFrame(function(){apply();raf=false})}},{passive:true});
