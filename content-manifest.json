@@ -1,221 +1,193 @@
 {
- "version": 3,
- "generated": "2026-12-15",
- "note": "Every block listed under 'invented' is written placeholder content, so the site reads as a finished thing to show people. Each block carries the matching data-c attribute in the HTML; a block without one is either a verified registration fact or a plain instruction to visitors. To swap in the real thing: replace the block's text in the page and delete its entry here. No entry in this file authorises an invented registration, approval, address, date or financial fact.",
+ "version": 4,
+ "generated": "2026-12-17",
+ "note": "Every block listed under \"invented\" is written placeholder content, so the site reads as a finished thing to show people. Inner-page blocks carry the matching data-c attribute in the HTML, and the home-page blocks are named by their \"where\" field; a block without one is either a verified registration fact or a plain instruction to visitors. To swap in the real thing: replace the block's text in the page and delete its entry here. No entry in this file authorises an invented registration, approval, address, date or financial fact.",
  "sites": {
   "meenakshi-foundation": {
    "repo": "vaibhav11123/meenakshi-foundation",
    "url": "https://vaibhav11123.github.io/meenakshi-foundation/",
    "invented": [
     {
-     "id": "meenakshi/index/arc-1",
-     "kind": "caption",
-     "where": "home &middot; opening, plate photograph 1",
-     "what_it_says_now": "A stand-in photograph of the kitchen, labelled \"The plate, at eleven\".",
+     "id": "meenakshi/index/hero-photo",
+     "kind": "photograph",
+     "where": "home &middot; opening",
+     "what_it_says_now": "A stand-in photograph behind the live clock.",
+     "replace_with": "A photograph taken at the kitchen, or delete the figure."
+    },
+    {
+     "id": "meenakshi/index/plates",
+     "kind": "copy block",
+     "where": "home &middot; what is on the plate",
+     "what_it_says_now": "Four plates: rice and dal, roti, the vegetable, water and a place to sit, each with a stand-in photograph.",
+     "replace_with": "The kitchen&rsquo;s own menu language, with photographs taken there."
+    },
+    {
+     "id": "meenakshi/index/band",
+     "kind": "copy block",
+     "where": "home &middot; three doors band",
+     "what_it_says_now": "The line about the kitchen being the work and the rest being paperwork, over a stand-in photograph.",
+     "replace_with": "The foundation&rsquo;s own words, and its own photograph."
+    },
+    {
+     "id": "meenakshi/index/day",
+     "kind": "copy block",
+     "where": "home &middot; the day, 06:00 to 20:00",
+     "what_it_says_now": "Six moments in the kitchen&rsquo;s day, from the shrine opening to the vessels being counted.",
+     "replace_with": "The kitchen&rsquo;s actual day, in its own words."
+    },
+    {
+     "id": "meenakshi/index/figures",
+     "kind": "figures",
+     "where": "home &middot; numbers band",
+     "what_it_says_now": "210 plates a day, 6 days a week, 9 volunteers, 2 years open.",
+     "replace_with": "Counts from the kitchen&rsquo;s own register."
+    },
+    {
+     "id": "meenakshi/index/gift-1",
+     "kind": "amount",
+     "where": "home &middot; what a gift feeds, row 1",
+     "what_it_says_now": "Rs 300 buys ten plates on a weekday.",
+     "replace_with": "The foundation&rsquo;s own figure."
+    },
+    {
+     "id": "meenakshi/index/gift-2",
+     "kind": "amount",
+     "where": "home &middot; what a gift feeds, row 2",
+     "what_it_says_now": "Rs 1,100 buys a day&rsquo;s dal, oil and gas.",
+     "replace_with": "The foundation&rsquo;s own figure."
+    },
+    {
+     "id": "meenakshi/index/gift-3",
+     "kind": "amount",
+     "where": "home &middot; what a gift feeds, row 3",
+     "what_it_says_now": "Rs 4,500 buys a week of rice and flour.",
+     "replace_with": "The foundation&rsquo;s own figure."
+    },
+    {
+     "id": "meenakshi/about/folder",
+     "kind": "paragraph",
+     "where": "who we are &middot; 01 The deed",
+     "what_it_says_now": "That the deed is kept in a plastic folder and handed to anyone who asks.",
+     "replace_with": "Where the deed is kept."
+    },
+    {
+     "id": "meenakshi/about/vessels",
+     "kind": "paragraph",
+     "where": "who we are &middot; 02 The kitchen",
+     "what_it_says_now": "That the vessels are counted at night and the count writes the shopping list.",
+     "replace_with": "The kitchen&rsquo;s actual practice, or delete."
+    },
+    {
+     "id": "meenakshi/about/pangat",
+     "kind": "paragraph",
+     "where": "who we are &middot; 03 The shrine",
+     "what_it_says_now": "That the floor in front of the shrine is where the pangat sits, swept twice.",
+     "replace_with": "The actual arrangement, or delete."
+    },
+    {
+     "id": "meenakshi/about/plate-photo",
+     "kind": "photograph caption",
+     "where": "who we are &middot; full-bleed photograph",
+     "what_it_says_now": "A stand-in photograph captioned as the plate before eleven.",
      "replace_with": "A photograph taken at the kitchen, with its own caption."
     },
     {
-     "id": "meenakshi/index/arc-2",
-     "kind": "caption",
-     "where": "home &middot; opening, plate photograph 2",
-     "what_it_says_now": "A stand-in photograph of the kitchen, labelled \"The line, at noon\".",
-     "replace_with": "A photograph taken at the kitchen, with its own caption."
+     "id": "meenakshi/about/office-note",
+     "kind": "paragraph",
+     "where": "who we are &middot; What is registered",
+     "what_it_says_now": "That two papers give different numbers for the registered office, so it is marked being confirmed.",
+     "replace_with": "The confirmed registered office, at which point the chip becomes Confirmed."
     },
     {
-     "id": "meenakshi/index/arc-3",
-     "kind": "caption",
-     "where": "home &middot; opening, plate photograph 3",
-     "what_it_says_now": "A stand-in photograph of the kitchen, labelled \"The fire, from nine\".",
-     "replace_with": "A photograph taken at the kitchen, with its own caption."
+     "id": "meenakshi/work/vegetable",
+     "kind": "paragraph",
+     "where": "the work &middot; 01 The kitchen",
+     "what_it_says_now": "That the vegetable is bought that morning from the market at the end of the lane.",
+     "replace_with": "The kitchen&rsquo;s actual buying practice."
     },
     {
-     "id": "meenakshi/index/arc-4",
-     "kind": "caption",
-     "where": "home &middot; opening, plate photograph 4",
-     "what_it_says_now": "A stand-in photograph of the kitchen, labelled \"Two hundred rotis\".",
-     "replace_with": "A photograph taken at the kitchen, with its own caption."
+     "id": "meenakshi/work/rota",
+     "kind": "paragraph",
+     "where": "the work &middot; 02 The shrine",
+     "what_it_says_now": "That the rota is written on the wall weekly and the shrine is never left unattended while open.",
+     "replace_with": "The actual rota practice, or delete."
     },
     {
-     "id": "meenakshi/index/arc-5",
-     "kind": "caption",
-     "where": "home &middot; opening, plate photograph 5",
-     "what_it_says_now": "A stand-in photograph of the kitchen, labelled \"The dough, at nine\".",
-     "replace_with": "A photograph taken at the kitchen, with its own caption."
+     "id": "meenakshi/work/register",
+     "kind": "paragraph",
+     "where": "the work &middot; 03 The office",
+     "what_it_says_now": "That the register records cost, never who ate.",
+     "replace_with": "Confirmation from the foundation, or delete."
     },
     {
-     "id": "meenakshi/index/plate-1",
-     "kind": "menu",
-     "where": "home &middot; 01 The plate",
-     "what_it_says_now": "The menu line: \"Rice and dal &mdash; Boiled rice, and a dal with turmeric and cumin.\".",
-     "replace_with": "What the kitchen actually served that week."
+     "id": "meenakshi/gov/street-photo",
+     "kind": "photograph caption",
+     "where": "the record &middot; full-bleed photograph",
+     "what_it_says_now": "A stand-in photograph captioned as the lane on a weekday.",
+     "replace_with": "A photograph of the actual street."
     },
     {
-     "id": "meenakshi/index/plate-2",
-     "kind": "menu",
-     "where": "home &middot; 01 The plate",
-     "what_it_says_now": "The menu line: \"Roti, rolled by hand &mdash; Two, three, four, as many as you take.\".",
-     "replace_with": "What the kitchen actually served that week."
+     "id": "meenakshi/gov/office-note",
+     "kind": "paragraph",
+     "where": "the record &middot; The particulars",
+     "what_it_says_now": "That the registered office is being confirmed because two papers differ, and nothing else is in doubt.",
+     "replace_with": "The confirmed registered office, at which point the chip becomes Confirmed."
     },
     {
-     "id": "meenakshi/index/plate-3",
-     "kind": "menu",
-     "where": "home &middot; 01 The plate",
-     "what_it_says_now": "The menu line: \"One vegetable &mdash; Whatever is cheapest and best that morning.\".",
-     "replace_with": "What the kitchen actually served that week."
+     "id": "meenakshi/gov/where",
+     "kind": "paragraph",
+     "where": "the record &middot; What we do not claim",
+     "what_it_says_now": "That any certificate would be with the department or the accountant.",
+     "replace_with": "The actual position, or delete."
     },
     {
-     "id": "meenakshi/index/plate-4",
-     "kind": "menu",
-     "where": "home &middot; 01 The plate",
-     "what_it_says_now": "The menu line: \"Water, and a place to sit &mdash; The pangat is the floor of the front room.\".",
-     "replace_with": "What the kitchen actually served that week."
+     "id": "meenakshi/help/late",
+     "kind": "paragraph",
+     "where": "get help &middot; 02 The line",
+     "what_it_says_now": "That a late arrival is told the next day the kitchen opens rather than sent away without a word.",
+     "replace_with": "The actual practice at the door."
     },
     {
-     "id": "meenakshi/index/day-1",
-     "kind": "prose",
-     "where": "home &middot; 02 The day, stop 06:00",
-     "what_it_says_now": "The day stop: \"06:00 &mdash; The shrine opens, and the first water goes on.\".",
-     "replace_with": "What actually happens at that hour."
+     "id": "meenakshi/help/queue",
+     "kind": "list item",
+     "where": "get help &middot; If you have never been",
+     "what_it_says_now": "That the pangat is the floor of the front room and nobody waits outside.",
+     "replace_with": "The actual arrangement, or delete."
     },
     {
-     "id": "meenakshi/index/day-2",
-     "kind": "prose",
-     "where": "home &middot; 02 The day, stop 09:00",
-     "what_it_says_now": "The day stop: \"09:00 &mdash; The dough, for two hundred rotis.\".",
-     "replace_with": "What actually happens at that hour."
+     "id": "meenakshi/help/second",
+     "kind": "list item",
+     "where": "get help &middot; If you have never been",
+     "what_it_says_now": "That a second plate is given without a question.",
+     "replace_with": "The actual practice, or delete."
     },
     {
-     "id": "meenakshi/index/day-3",
-     "kind": "prose",
-     "where": "home &middot; 02 The day, stop 10:30",
-     "what_it_says_now": "The day stop: \"10:30 &mdash; The dal goes on, and the kitchen smells of it.\".",
-     "replace_with": "What actually happens at that hour."
+     "id": "meenakshi/support/amounts",
+     "kind": "paragraph",
+     "where": "support &middot; what a gift feeds",
+     "what_it_says_now": "That the amounts are market cost and are reviewed when the market moves.",
+     "replace_with": "The foundation&rsquo;s own figures, or delete."
     },
     {
-     "id": "meenakshi/index/day-4",
-     "kind": "prose",
-     "where": "home &middot; 02 The day, stop 11:00",
-     "what_it_says_now": "The day stop: \"11:00 &mdash; The first plates go out. The line does not stop until one.\".",
-     "replace_with": "What actually happens at that hour."
+     "id": "meenakshi/contact/street-photo",
+     "kind": "photograph caption",
+     "where": "contact &middot; full-bleed photograph",
+     "what_it_says_now": "A stand-in photograph captioned as the lane to the door.",
+     "replace_with": "A photograph of the actual lane."
     },
     {
-     "id": "meenakshi/index/day-5",
-     "kind": "prose",
-     "where": "home &middot; 02 The day, stop 13:00",
-     "what_it_says_now": "The day stop: \"13:00 &mdash; The vessels are washed, and the kitchen shuts.\".",
-     "replace_with": "What actually happens at that hour."
+     "id": "meenakshi/contact/directions",
+     "kind": "paragraph",
+     "where": "contact &middot; Finding the door",
+     "what_it_says_now": "That C-154 is on the lane rather than the main road, with the shrine facing it.",
+     "replace_with": "The actual way to find the door."
     },
     {
-     "id": "meenakshi/index/day-6",
-     "kind": "prose",
-     "where": "home &middot; 02 The day, stop 20:00",
-     "what_it_says_now": "The day stop: \"20:00 &mdash; The shrine shuts, and the vessels are counted.\".",
-     "replace_with": "What actually happens at that hour."
-    },
-    {
-     "id": "meenakshi/index/num-1",
-     "kind": "figure",
-     "where": "home &middot; 04 In numbers",
-     "what_it_says_now": "A counted figure: 210 &mdash; Plates a day.",
-     "replace_with": "The number from the kitchen register, for the year it covers."
-    },
-    {
-     "id": "meenakshi/index/num-2",
-     "kind": "figure",
-     "where": "home &middot; 04 In numbers",
-     "what_it_says_now": "A counted figure: 6 &mdash; Days a week.",
-     "replace_with": "The number from the kitchen register, for the year it covers."
-    },
-    {
-     "id": "meenakshi/index/num-3",
-     "kind": "figure",
-     "where": "home &middot; 04 In numbers",
-     "what_it_says_now": "A counted figure: 9 &mdash; Volunteers.",
-     "replace_with": "The number from the kitchen register, for the year it covers."
-    },
-    {
-     "id": "meenakshi/index/num-4",
-     "kind": "figure",
-     "where": "home &middot; 04 In numbers",
-     "what_it_says_now": "A counted figure: 2 &mdash; Years open.",
-     "replace_with": "The number from the kitchen register, for the year it covers."
-    },
-    {
-     "id": "meenakshi/index/quote",
-     "kind": "quote",
-     "where": "home &middot; pull quote",
-     "what_it_says_now": "A sentence attributed to \"a volunteer\".",
-     "replace_with": "The volunteer&rsquo;s own words, with their name, or the quote removed."
-    },
-    {
-     "id": "meenakshi/index/tier-1",
-     "kind": "prose",
-     "where": "home &middot; 05 Support",
-     "what_it_says_now": "What one amount buys: Rs 300 &mdash; Ten plates, on a weekday.",
-     "replace_with": "The kitchen&rsquo;s own figure for what a gift buys."
-    },
-    {
-     "id": "meenakshi/index/tier-2",
-     "kind": "prose",
-     "where": "home &middot; 05 Support",
-     "what_it_says_now": "What one amount buys: Rs 1,100 &mdash; A day&rsquo;s dal, oil and gas.",
-     "replace_with": "The kitchen&rsquo;s own figure for what a gift buys."
-    },
-    {
-     "id": "meenakshi/index/tier-3",
-     "kind": "prose",
-     "where": "home &middot; 05 Support",
-     "what_it_says_now": "What one amount buys: Rs 4,500 &mdash; A week of rice and flour.",
-     "replace_with": "The kitchen&rsquo;s own figure for what a gift buys."
-    },
-    {
-     "id": "meenakshi/support/tier-1",
-     "kind": "prose",
-     "where": "support &middot; amounts",
-     "what_it_says_now": "What one amount buys: Rs 300 &mdash; Ten plates, on a weekday.",
-     "replace_with": "The kitchen&rsquo;s own figure for what a gift buys."
-    },
-    {
-     "id": "meenakshi/support/tier-2",
-     "kind": "prose",
-     "where": "support &middot; amounts",
-     "what_it_says_now": "What one amount buys: Rs 1,100 &mdash; A day&rsquo;s dal, oil and gas.",
-     "replace_with": "The kitchen&rsquo;s own figure for what a gift buys."
-    },
-    {
-     "id": "meenakshi/support/tier-3",
-     "kind": "prose",
-     "where": "support &middot; amounts",
-     "what_it_says_now": "What one amount buys: Rs 4,500 &mdash; A week of rice and flour.",
-     "replace_with": "The kitchen&rsquo;s own figure for what a gift buys."
-    },
-    {
-     "id": "meenakshi/work/num-1",
-     "kind": "figure",
-     "where": "work &middot; In numbers",
-     "what_it_says_now": "A counted figure: 210 &mdash; Plates a day.",
-     "replace_with": "The number from the kitchen register."
-    },
-    {
-     "id": "meenakshi/work/num-2",
-     "kind": "figure",
-     "where": "work &middot; In numbers",
-     "what_it_says_now": "A counted figure: 6 &mdash; Days a week.",
-     "replace_with": "The number from the kitchen register."
-    },
-    {
-     "id": "meenakshi/work/num-3",
-     "kind": "figure",
-     "where": "work &middot; In numbers",
-     "what_it_says_now": "A counted figure: 9 &mdash; Volunteers.",
-     "replace_with": "The number from the kitchen register."
-    },
-    {
-     "id": "meenakshi/work/num-4",
-     "kind": "figure",
-     "where": "work &middot; In numbers",
-     "what_it_says_now": "A counted figure: 2 &mdash; Years open.",
-     "replace_with": "The number from the kitchen register."
+     "id": "meenakshi/contact/restday",
+     "kind": "list item",
+     "where": "contact &middot; Before you come",
+     "what_it_says_now": "That the kitchen rests one day a week without naming which day, and to ring for it.",
+     "replace_with": "The actual rest day, which the site should then state."
     }
    ]
   }
