@@ -196,3 +196,5 @@ html.no-js .w{opacity:1;transform:none}
  .cards{grid-template-columns:1fr}
  .sub .toggle{font-size:.5rem;padding:.4rem .6rem}
 }
+
+main{overflow-x:clip}
